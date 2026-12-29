@@ -1,10 +1,16 @@
 # atlas-071-lumen
 
-Wavetable synth that turns images directly into playable tones
+**Light trace** · Scan keyframes with a tempo-synced LFO.
+
+![Atlas 071 Light trace CLAP editor with Contrast, Smear, Edge and Scan controls](docs/screenshot.png)
+
+[More in Wavetables and textures](https://github.com/offlineartisan/gedk-atlas#wavetables-and-textures) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [pixelsncodes/lumen](https://github.com/pixelsncodes/lumen) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Wavetable synth that turns images directly into playable tones
 
 ## Download (Linux & macOS CLAP)
 
